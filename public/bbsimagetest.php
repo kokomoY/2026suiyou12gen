@@ -41,7 +41,6 @@ if (isset($_POST['body'])) {
 $select_sth = $dbh->prepare('SELECT * FROM bbs_entries ORDER BY created_at DESC');
 $select_sth->execute();
 ?>
-
 <head>
   <title>画像投稿できる掲示板</title>
 </head>
@@ -50,7 +49,6 @@ $select_sth->execute();
 <form method="POST" action="./bbsimagetest.php" enctype="multipart/form-data">
   <textarea name="body" required></textarea>
   <div style="margin: 1em 0;">
-    <input type="file" accept="image/*" name="image">
     <input type="file" accept="image/*" name="image" id="imageInput">
   </div>
   <button type="submit">送信</button>
@@ -91,4 +89,3 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
-</script>
