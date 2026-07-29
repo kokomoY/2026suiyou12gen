@@ -1,10 +1,21 @@
-# 掲示板アプリ
+## 掲示板アプリ
 
-## 写真が投稿できる掲示板アプリです
+### 写真が投稿できる掲示板アプリです
 
-## 起動方法
+#### リポジトリをクローンする
 
-### Dockerを起動
-```bash
+```
+git clone git@github.com:kokomoY/2026suiyou12gen.git
+```
+
+#### 起動
+
+```
 docker compose up
+```
+
+#### アクセス
+
+```
+http://[EC2インスタンスのアドレス]/bbsimagetest.php
 ```
