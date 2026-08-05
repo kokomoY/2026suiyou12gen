@@ -43,12 +43,14 @@ $select_sth->execute();
 ?>
 <head>
   <title>画像投稿できる掲示板</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/style.css">
 </head>
 
 <!-- フォームのPOST先はこのファイル自身にする -->
 <form method="POST" action="./bbsimagetest.php" enctype="multipart/form-data">
   <textarea name="body" required></textarea>
-  <div style="margin: 1em 0;">
+  <div class="image-form">
     <input type="file" accept="image/*" name="image" id="imageInput">
   </div>
   <button type="submit">送信</button>
@@ -57,7 +59,7 @@ $select_sth->execute();
 <hr>
 
 <?php foreach($select_sth as $entry): ?>
-  <dl style="margin-bottom: 1em; padding-bottom: 1em; border-bottom: 1px solid #ccc;">
+  <dl class="post">
     <dt>ID</dt>
     <dd><?= $entry['id'] ?></dd>
     <dt>日時</dt>
@@ -67,7 +69,7 @@ $select_sth->execute();
       <?= nl2br(htmlspecialchars($entry['body'])) // 必ず htmlspecialchars() すること ?>
       <?php if(!empty($entry['image_filename'])): // 画像がある場合は img 要素を使って表示 ?>
       <div>
-        <img src="/image/<?= $entry['image_filename'] ?>" style="max-height: 10em;">
+        <img class="post-image" src="/image/<?= $entry['image_filename'] ?>">
       </div>
       <?php endif; ?>
     </dd>
