@@ -22,7 +22,7 @@ docker compose up
 ```
 docker compose exec mysql example_db
 ```
-##### TABLE 追加
+##### TABLE作成
 ```
 CREATE TABLE `bbs_entries` (
     `id` INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
