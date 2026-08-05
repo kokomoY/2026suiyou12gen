@@ -11,6 +11,10 @@ git clone git@github.com:kokomoY/2026suiyou12gen.git
 #### 起動
 
 ```
+cd dockertest
+```
+
+```
 docker compose up
 ```
 
