@@ -14,6 +14,19 @@ git clone git@github.com:kokomoY/2026suiyou12gen.git
 docker compose up
 ```
 
+#### MySQL 
+```
+docker compose exec mysql example_db
+```
+
+```
+CREATE TABLE `bbs_entries` (
+    `id` INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `body` TEXT NOT NULL,
+    `created_at` DATETIME DEFAULT CURRENT_TIMESTAMP`
+);
+```
+
 #### アクセス
 
 ```
