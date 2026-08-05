@@ -22,13 +22,17 @@ docker compose up
 ```
 docker compose exec mysql example_db
 ```
-
+##### TABLE 追加
 ```
 CREATE TABLE `bbs_entries` (
     `id` INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
     `body` TEXT NOT NULL,
     `created_at` DATETIME DEFAULT CURRENT_TIMESTAMP`
 );
+```
+##### 画像を保存するパスを入れておくカラム
+```
+ALTER TABLE `bbs_entries` ADD COLUMN image_filename TEXT DEFAULT NULL;
 ```
 
 #### アクセス
